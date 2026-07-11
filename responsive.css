@@ -1,0 +1,154 @@
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+/* Tablets */
+
+@media(max-width:900px){
+
+
+.container{
+
+    width:90%;
+
+    padding:25px;
+
+}
+
+
+
+.input-section{
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.stats{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+#taskList li{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+}
+
+
+
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+
+body{
+
+    padding:10px;
+
+}
+
+
+
+.container{
+
+    width:100%;
+
+    padding:20px;
+
+}
+
+
+
+h1{
+
+    font-size:24px;
+
+    text-align:center;
+
+}
+
+
+
+
+
+.input-section input,
+.input-section select,
+.input-section button{
+
+
+    width:100%;
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+
+
+#searchInput{
+
+    width:100%;
+
+}
+
+
+
+.filters{
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+
+}
+
+
+
+.filter-btn{
+
+    width:100%;
+
+}
+
+
+
+
+#taskList li{
+
+
+    padding:15px;
+
+}
+
+
+
+
+#taskList button{
+
+
+    padding:8px;
+
+}
+
+
+
+}

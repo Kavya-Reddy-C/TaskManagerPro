@@ -1,0 +1,142 @@
+/* =========================
+   DARK MODE THEME
+========================= */
+
+
+body.dark {
+
+    background: #111827;
+    color: white;
+
+}
+
+
+
+/* Main Container */
+
+body.dark .container {
+
+    background: #1f2937;
+    color: white;
+
+}
+
+
+
+/* Heading */
+
+body.dark h1 {
+
+    color: white;
+
+}
+
+
+
+/* Input Section */
+
+body.dark input,
+body.dark select {
+
+    background: #374151;
+    color: white;
+    border: 1px solid #6b7280;
+
+}
+
+
+
+/* Buttons */
+
+body.dark button {
+
+    color: white;
+
+}
+
+
+
+/* Add Task Button */
+
+body.dark #addTaskBtn {
+
+    background: #2563eb;
+    color: white;
+
+}
+
+
+
+/* Search Box */
+
+body.dark #searchInput {
+
+    background: #374151;
+    color: white;
+
+}
+
+
+
+/* Task List Cards */
+
+body.dark #taskList li {
+
+    background: #374151;
+    color: white;
+    border: 1px solid #4b5563;
+
+}
+
+
+
+/* Completed Task */
+
+body.dark .completed {
+
+    opacity: 0.6;
+
+}
+
+
+
+/* Paragraph Text */
+
+body.dark p {
+
+    color: #e5e7eb;
+
+}
+
+
+
+/* Statistics Cards */
+
+body.dark .stats-card,
+body.dark .card {
+
+    background: #374151;
+    color: white;
+
+}
+
+
+
+/* Filter Buttons */
+
+body.dark .filter-btn {
+
+    background: #374151;
+    color: white;
+
+}
+
+
+
+/* Hover Effects */
+
+body.dark button:hover {
+
+    opacity: 0.8;
+
+}
